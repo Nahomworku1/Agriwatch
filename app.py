@@ -429,7 +429,7 @@ st.dataframe(tbl.rename(columns={
 st.markdown(f"""
 <div class="footer">
   <strong>AgriWatch — Food Security Intelligence Explorer</strong><br>
-  Built by <strong>Nahom Melkamu Worku</strong> · BSc Economics & Data Science, University of Cassino, Italy (graduating July 2026)<br>
+  Built by <strong>Nahom Melkamu Worku</strong> · BSc Economics & Data Science, University of Cassino, Italy <br>
   Inspired by experience at the <strong>FAO World Food Forum — Science & Innovation Forum, October 2025</strong><br><br>
   Data: FAOSTAT Public API · World Bank Open Data · FAO Food Price Index (2022–2024 estimates)<br>
   <span style='color:{FAO_CYAN};'>This prototype demonstrates how open FAO data can power actionable intelligence for digital agriculture decision-making.</span>
